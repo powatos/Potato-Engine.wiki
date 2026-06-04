@@ -1,4 +1,3 @@
-<hr style="border: 0; border-top: 1px solid #ccc; margin-bottom: 20px;">
 <footer style="display: flex; justify-content: space-between; align-items: center; color: #666; font-size: 0.85em; font-family: sans-serif;">
     <div>
         <strong>Potato Engine</strong><br>
